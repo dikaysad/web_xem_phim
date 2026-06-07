@@ -1,0 +1,9 @@
+{
+  "name": "CineStream Premium",
+  "description": "Enterprise-level cinematic streaming platform with AI recommendations, real-time analytics, and premium video playback.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": []
+}

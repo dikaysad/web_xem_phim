@@ -1,0 +1,52 @@
+import { Movie } from "../types";
+
+export const MOCK_MOVIES: Movie[] = [
+  {
+    id: "1",
+    title: "Interstellar",
+    description: "A team of explorers travel through a wormhole in space in an attempt to ensure humanity's survival.",
+    backdrop: "https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=2072",
+    poster: "https://images.unsplash.com/photo-1614728263952-84ea206f99b6?q=80&w=1000",
+    rating: 8.7,
+    year: 2014,
+    duration: "2h 49m",
+    category: "Sci-Fi",
+    videoUrl: "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8",
+  },
+  {
+    id: "2",
+    title: "Inception",
+    description: "A thief who steals corporate secrets through the use of dream-sharing technology is given the inverse task of planting an idea into the mind of a C.E.O.",
+    backdrop: "https://images.unsplash.com/photo-1536440136628-849c177e76a1?q=80&w=2050",
+    poster: "https://images.unsplash.com/photo-1594909122845-11baa439b7bf?q=80&w=1000",
+    rating: 8.8,
+    year: 2010,
+    duration: "2h 28m",
+    category: "Action",
+    videoUrl: "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8",
+  },
+  {
+    id: "3",
+    title: "The Dark Knight",
+    description: "When the menace known as the Joker wreaks havoc and chaos on the people of Gotham, Batman must accept one of the greatest psychological and physical tests of his ability to fight injustice.",
+    backdrop: "https://images.unsplash.com/photo-1478720568477-152d9b164e26?q=80&w=2070",
+    poster: "https://images.unsplash.com/photo-1509248961158-e54f6934749c?q=80&w=1000",
+    rating: 9.0,
+    year: 2008,
+    duration: "2h 32m",
+    category: "Action",
+    videoUrl: "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8",
+  },
+  {
+    id: "4",
+    title: "Arrival",
+    description: "A linguist works with the military to communicate with alien lifeforms after twelve mysterious spacecraft appear around the world.",
+    backdrop: "https://images.unsplash.com/photo-1536440136628-849c177e76a1?q=80&w=2050",
+    poster: "https://images.unsplash.com/photo-1536440136628-849c177e76a1?q=80&w=1000",
+    rating: 7.9,
+    year: 2016,
+    duration: "1h 56m",
+    category: "Sci-Fi",
+    videoUrl: "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8",
+  }
+];
